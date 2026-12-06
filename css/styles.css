@@ -497,6 +497,34 @@
       margin-bottom: 2px;
     }
 
+    /* Three Best Rated award seal on hero image */
+    .award-seal {
+      position: absolute;
+      bottom: -60px;
+      right: -60px;
+      z-index: 2;
+      display: inline-block;
+      border: 0;
+    }
+
+    .award-seal-img {
+      display: block;
+      width: 170px;
+      max-width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .award-seal {
+        bottom: -12px;
+        right: 0;
+      }
+
+      .award-seal-img {
+        width: 120px;
+      }
+    }
+
     /* ==============================================================
        ABOUT SECTION
        ============================================================== */

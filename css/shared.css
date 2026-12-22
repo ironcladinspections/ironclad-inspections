@@ -264,3 +264,6 @@ nav .logo span { color: var(--gold); }
       background: var(--gold);
       color: var(--black);
     }
+
+/* Buttons must be inline-block or side-by-side buttons overlap when they wrap on mobile */
+.btn-primary, .btn-secondary { display: inline-block; }

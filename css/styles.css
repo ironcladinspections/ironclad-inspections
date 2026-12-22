@@ -2481,3 +2481,77 @@
       }
     }
 
+
+    /* ==============================================================
+       RESPONSIVE — COMPACT SERVICES / INCLUDED CARDS (≤ 640px)
+       Both card sections were a single tall column on phones.
+       Two compact columns with tighter padding and type cut the
+       scroll roughly in half; desktop layout is unchanged.
+       ============================================================== */
+    @media (max-width: 640px) {
+      .services-header,
+      .included-header {
+        margin-bottom: 28px;
+      }
+
+      .services-grid,
+      .included-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .service-card,
+      .included-card {
+        padding: 16px 14px;
+      }
+
+      .service-icon,
+      .included-icon {
+        width: 36px;
+        height: 36px;
+        margin-bottom: 10px;
+      }
+
+      .service-icon svg,
+      .included-icon svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .service-title {
+        font-size: 0.95rem;
+        margin-bottom: 8px;
+      }
+
+      .included-title {
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+      }
+
+      .service-desc,
+      .included-desc {
+        font-size: 0.85rem;
+        line-height: 1.5;
+      }
+
+      .service-desc {
+        margin-bottom: 12px;
+      }
+
+      .service-checklist {
+        gap: 6px;
+      }
+
+      .service-checklist li {
+        font-size: 0.82rem;
+        line-height: 1.45;
+        padding-left: 16px;
+      }
+
+      /* Keep in-card links comfortably tappable in the narrow cards */
+      .included-sample-link,
+      .included-learn-more {
+        padding: 8px 0;
+        margin-top: 4px;
+      }
+    }
